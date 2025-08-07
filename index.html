@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="widt.hdevice-wdth, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   <h1>tamires</h1> 
+
+<h3>Escreva a sigla do seu pais</h3>
+<input type="text" id="sigla" placeholder="Ex: BR" />
+
+</br>
+<button onclick="validarPais()">validar</button>
+</body>
+
+   <script>
+    function validarPais() {
+
+    const country = document.getElementById("sigla").value
+    alert ("você digitou:"  country)
+    }
+    if (country == "BR") {
+alert ("você está no Brasil")
+    } else if(country == "EUA") {
+        alert("você está nos Estados Unidos")
+    } else {
+        alert("Não identifiquei o seu pais")
+    }
+   </script>
+
+</html>
